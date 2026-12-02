@@ -4,7 +4,7 @@
 <div id="ad" style="display:none"><button id="rf">↻ Refresh</button><button id="dl">⬇ Download Excel (CSV)</button><input id="ft" placeholder="Search name / class"><span id="ct"></span></div></div>
 <div class="card" id="tb" style="overflow:auto;max-height:75vh"></div>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script>const CFG={apiKey:"AIzaSyDRrJAOQIo-JxPpkjAa9K9rQNJpXYeSDOg",authDomain:"gen-lang-client-0244358424.firebaseapp.com",projectId:"gen-lang-client-0244358424",storageBucket:"gen-lang-client-0244358424.firebasestorage.app",messagingSenderId:"1092035885523",appId:"1:1092035885523:web:a508545f427ebf84491726"};let rows=[];const $=s=>document.querySelector(s);
+<script>const CFG={apiKey:"AIzaSyAlkrSsPKD-CB3s_6dGmi17xljuo4VFNl8",authDomain:"sound-explorer-7e24b.firebaseapp.com",projectId:"sound-explorer-7e24b",storageBucket:"sound-explorer-7e24b.firebasestorage.app",messagingSenderId:"355823705358",appId:"1:355823705358:web:8d05f995f5d4a32080cb5f"};let rows=[];const $=s=>document.querySelector(s);
 if(!CFG){document.body.insertAdjacentHTML('beforeend','<p>Firebase config is missing.</p>')}else{firebase.initializeApp(CFG);const A=firebase.auth(),D=firebase.firestore();
 $('#in').onclick=()=>A.signInWithEmailAndPassword($('#em').value,$('#pw').value).catch(e=>$('#er').textContent=e.message);
 A.onAuthStateChanged(u=>{$('#lg').style.display=u?'none':'';$('#ad').style.display=u?'':'none';if(u)load()});
